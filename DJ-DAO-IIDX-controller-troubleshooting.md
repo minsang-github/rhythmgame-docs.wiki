@@ -38,16 +38,22 @@ If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD
  
 ## FAQ:
 Q: Do I need joy2key still?
+
 A: If you're on the latest firmware, no.
  
+
 Q: I can't switch modes? What are modes? Is it edible?
+
 A: Follow #3 and #4.
  
 Q: My turntable occasionally stops moving if I change directions.
+
 A: Follow #7 and #8.
  
 Q: Turntable just drops really fast scratches // turntable "deadzone" is too large
+
 A: Buy an arcin or use other PCBs. Dao PCBs aren't great for fast scratches.
  
 Q: AHH! Did I brick my controller when flashing the firmware?
+
 A: Check the FAQ at the bottom of the link in #3 ("How to deal with upgrade fail"). You can recover it.
