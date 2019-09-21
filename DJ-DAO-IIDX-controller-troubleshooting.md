@@ -9,8 +9,6 @@ B. Older PCBs. These are green. You can't update firmware on this. This is not c
  
 This FAQ only covers the newer ones mentioned in A.
  
----
- 
 ## Troubleshooting your DAO, follow in order without skipping steps:
  
 0. Have you ever installed a driver to make PS3/4 DualShock controllers work on your PC? If so, uninstall them right now. They tend to cause trouble with other controllers.
@@ -36,6 +34,14 @@ This FAQ only covers the newer ones mentioned in A.
 Last resort: get a replacement PCB
 If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD plus expensive shipping), or get an arcin ($50 USD, incl shipping), or look into alternatives: USBemani, Arduino-based solutions, etc. Don't forget to check various sell/buy marketplaces for used items.
  
+## Key notes on troubleshooting DAO hardware
+
+* Opening it up: the bottom panel is attached using magnets. No screws required! Grab the rubber feet and pull it off.
+
+* Turntable making "grinding" noise - the saw-tooth disc inside your controller is touching the sensors. Take the TT center sticker off & adjust the screws. And by "adjust" try both loosening & tightening it, making sure that the disc does not touch the sensors and instead float between them.
+
+* Are you having trouble disconnecting the wires from switches? The spade connector on quick-release *may* have a small lever that releases the grip. Not all connectors have it, keep in mind.
+
 ## FAQ:
 Q: Do I need joy2key still?
 
