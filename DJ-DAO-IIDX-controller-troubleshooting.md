@@ -1,0 +1,53 @@
+DJ DAO IIDX controller troubleshooting guide -- Last updated 2018-02-13
+ 
+Before we begin: PCB variants
+Dao produced multiple generations of PCB (logic board inside your controller). Largely, there are two groups. Open up the back plate of your controller (it's magnetic - pull on the rubber feet) and take a look at the PCB...
+ 
+A. New "2014" version PCBs. These are black in color and has this written: SS001 V0.x or SS001 V1.x (where x is a number). Has upgradable firmware.
+ 
+B. Older PCBs. These are green. You can't update firmware on this. This is not covered here. I recommend that you get a new PCB if you're having trouble with these.
+ 
+This FAQ only covers the newer ones mentioned in A.
+ 
+---
+ 
+Troubleshooting your DAO, in order:
+ 
+0. Have you ever installed a driver to make PS3/4 DualShock controllers work on your PC? If so, uninstall them right now. They tend to cause trouble with other controllers.
+ 
+1. Plug in both red & black USB cable into USB ports in the rear of your computer. Alternatively, use a POWERED USB 2.0 hub. If your USB hub plugs into the wall socket ("mains"), it's powered. If it doesn't, you have the wrong hub.
+ 
+2. Open Start Menu and search for "Set up USB game controllers". Check that your controller shows up there. If nothing is there, try different USB ports, check your USB cables, or maybe your PCB is completely busted.
+ 
+3. Make sure you're on the latest firmware. See https://www.gamo2.com/en/firmware/ for instructions. v1.23 is the latest as of this writing. Some people swear by v1.22, that's fine too. Check their FAQ for details.
+ 
+4. Now that you upgraded the firmware, try switching game modes. See the link from #2 and look for "how to switch mode". You want to be in HID-light mode (#6 key lights up). A lot of people get stuck in the wrong mode (Infinitas or LR2) -- don't use those for IIDX. You'll need to remap your input again in tools.
+ 
+5. Open up USB game controllers control panel again. You should see a PS3Controller. Check that all your buttons work & spinning the analog causes the analog stick to move. If turntable is wonky, try flashing the new firmware again and see if that fixes it. If it's still weird, open up the controller and check the sensors are not out place & cables are all plugged in. It should look like this when TT is turned: https://youtu.be/6g771LxV6w8
+ 
+6. Get the latest tools and place into IIDX directory. Here, let's use bemanitools.
+ 
+7. Launch config.bat. In Buttons tab, map your buttons. Make sure that P1 TT +, P1 TT -, P1 TT +/-, P2 TT +, P2 TT -, P2 TT +/- are all BLANK. Do not use any of these for your controller.
+ 
+8. Analogs. This is where you set up your turntable. Pick PS3Controller from the drop down. Pick X or Y from Control -- spin your turntable and see if it works as you expect. If the turntables spin the wrong way, you're in Infinitas mode. If none of them make the circle turn, you might be in LR2 mode.
+ 
+9. Map your Lights if you want to. Select a device from Device drop-down, pick PS3Controller, and set up your HID lights.
+ 
+Last resort: get a replacement PCB
+If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD plus expensive shipping), or get an arcin ($50 USD, incl shipping), or look into alternatives: USBemani, Arduino-based solutions, etc. Don't forget to check various sell/buy marketplaces for used items.
+ 
+FAQ:
+Q: Do I need joy2key still?
+A: If you're on the latest firmware, no.
+ 
+Q: I can't switch modes? What are modes? Is it edible?
+A: Follow #3 and #4.
+ 
+Q: My turntable occasionally stops moving if I change directions.
+A: Follow #7 and #8.
+ 
+Q: Turntable just drops really fast scratches // turntable "deadzone" is too large
+A: Buy an arcin or use other PCBs. Dao PCBs aren't great for fast scratches.
+ 
+Q: AHH! Did I brick my controller when flashing the firmware?
+A: Check the FAQ at the bottom of the link in #3 ("How to deal with upgrade fail"). You can recover it.
