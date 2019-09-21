@@ -25,7 +25,7 @@ This FAQ only covers the newer ones mentioned in A.
  
 5. Open up USB game controllers control panel again. You should see a PS3Controller. Check that all your buttons work & spinning the analog causes the analog stick to move. If turntable is wonky, try flashing the new firmware again and see if that fixes it. If it's still weird, open up the controller and check the sensors are not out place & cables are all plugged in. It should look like this when TT is turned: https://youtu.be/6g771LxV6w8
  
-6. Get the latest tools and place into IIDX directory. Here, let's use bemanitools.
+6. Get the latest tools and place into IIDX directory.
  
 7. Launch config.bat. In Buttons tab, map your buttons. Make sure that P1 TT +, P1 TT -, P1 TT +/-, P2 TT +, P2 TT -, P2 TT +/- are all BLANK. Do not use any of these for your controller.
  
