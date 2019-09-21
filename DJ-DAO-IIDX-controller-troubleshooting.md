@@ -1,6 +1,6 @@
-DJ DAO IIDX controller troubleshooting guide -- Last updated 2018-02-13
+# DJ DAO IIDX controller troubleshooting guide -- Last updated 2018-02-13
  
-Before we begin: PCB variants
+## Before we begin: PCB variants
 Dao produced multiple generations of PCB (logic board inside your controller). Largely, there are two groups. Open up the back plate of your controller (it's magnetic - pull on the rubber feet) and take a look at the PCB...
  
 A. New "2014" version PCBs. These are black in color and has this written: SS001 V0.x or SS001 V1.x (where x is a number). Has upgradable firmware.
@@ -11,7 +11,7 @@ This FAQ only covers the newer ones mentioned in A.
  
 ---
  
-Troubleshooting your DAO, in order:
+## Troubleshooting your DAO, follow in order without skipping steps:
  
 0. Have you ever installed a driver to make PS3/4 DualShock controllers work on your PC? If so, uninstall them right now. They tend to cause trouble with other controllers.
  
@@ -36,7 +36,7 @@ Troubleshooting your DAO, in order:
 Last resort: get a replacement PCB
 If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD plus expensive shipping), or get an arcin ($50 USD, incl shipping), or look into alternatives: USBemani, Arduino-based solutions, etc. Don't forget to check various sell/buy marketplaces for used items.
  
-FAQ:
+## FAQ:
 Q: Do I need joy2key still?
 A: If you're on the latest firmware, no.
  
