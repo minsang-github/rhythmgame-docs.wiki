@@ -1,4 +1,4 @@
-# DJ DAO IIDX controller troubleshooting guide -- Last updated 2018-02-13
+# DJ DAO IIDX controller troubleshooting guide
  
 ## Before we begin: PCB variants
 Dao produced multiple generations of PCB (logic board inside your controller). Largely, there are two groups. Open up the back plate of your controller (it's magnetic - pull on the rubber feet) and take a look at the PCB...
