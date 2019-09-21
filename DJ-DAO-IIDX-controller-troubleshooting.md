@@ -30,7 +30,9 @@ This FAQ only covers the newer ones mentioned in A.
 8. Analogs. This is where you set up your turntable. Pick PS3Controller from the drop down. Pick X or Y from Control -- spin your turntable and see if it works as you expect. If the turntables spin the wrong way, you're in Infinitas mode. If none of them make the circle turn, you might be in LR2 mode.
  
 9. Map your Lights if you want to. Select a device from Device drop-down, pick PS3Controller, and set up your HID lights.
- 
+
+Still not working? Check your wiring - see below.
+
 Last resort: get a replacement PCB
 If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD plus expensive shipping), or get an arcin ($50 USD, incl shipping), or look into alternatives: USBemani, Arduino-based solutions, etc. Don't forget to check various sell/buy marketplaces for used items.
  
