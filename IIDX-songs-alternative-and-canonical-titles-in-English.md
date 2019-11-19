@@ -13,6 +13,7 @@ In no particular order:
 |共鳴遊戯の華|Naikara|notable part from lyrics|
 |駅猫のワルツ|ekineko, station cat|first two characters, literal translation of former|
 |ワルツ第17番 ト短調 "大犬のワルツ"|VALSE, big dog waltz|genre name, literal translation|
+|音楽|ongaku, silent|romanized title, pop'n genre|
 
 Notes
-* pop'n genre name - in older versions of pop'n music, songs were listed with their genre instead of their song title.
+* pop'n genre name - in older versions of pop'n music, songs were listed with their genre in the song selection. Notable songs from pop'n are often referred to by their genre instead of the song title.
