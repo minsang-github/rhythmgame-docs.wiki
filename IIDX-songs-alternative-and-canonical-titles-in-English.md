@@ -1,3 +1,4 @@
+In no particular order:
 
 |Official|Alternatives|Notes|
 |---|---|---|
@@ -11,6 +12,7 @@
 |疾風迅雷|Kumokiri, Shippuu|artist name, rominization of first two characters|
 |共鳴遊戯の華|Naikara|notable part from lyrics|
 |駅猫のワルツ|ekineko, station cat|first two characters, literal translation of former|
+|ワルツ第17番 ト短調 "大犬のワルツ"|VALSE, big dog waltz|genre name, literal translation|
 
 Notes
 * pop'n genre name - in older versions of pop'n music, songs were listed with their genre instead of their song title.
