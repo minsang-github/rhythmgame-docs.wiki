@@ -5,25 +5,19 @@ In no particular order:
 |灼熱Beach Side Bunny|BSB|often abbreviated to differentiate from LTR|
 |灼熱 Pt.2 Long Train Running|LTR|abbreviated title|
 |X-DEN|kaiden|X is Greek letter chi (kai)|
-|neu|niente|pop'n genre|
 |perditus†paradisus|perditus, pp||
 |Fascination MAXX|faxx|shortened nick name|
-|ƒƒƒƒƒ (fffff)|HARD Pf|pop'n genre|
-|少年は空を辿る|murakumo|pop'n genre|
-|シュレーディンガーの猫 (Schrödinger's cat)|TOY CONTEMPORARY, TOYCON|pop'n genre|
-|凛として咲く花の如く|Nadeshiko Rock|pop'n genre|
-|黒髪乱れし修羅となりて|Nadeshiko Metal, Kurokami|pop'n genre, romanisation of first word|
 |疾風迅雷|Kumokiri, Shippuu, Lightning Speed|artist name, rominization of 疾風, LED ticker text|
 |共鳴遊戯の華|Naikara|notable part from lyrics|
 |駅猫のワルツ|ekineko, station cat|first two characters, literal translation of former|
 |ワルツ第17番 ト短調 "大犬のワルツ"|VALSE, big dog waltz|genre name, literal translation|
-|音楽|ongaku, silent|romanized title, pop'n genre|
 |†渚の小悪魔ラヴリィ～レイディオ†|koakuma|romanisation of 悪魔|
 |廿|twenty|literal translation|
 |超青少年ノ為ノ超多幸ナ超古典的超舞曲|very juvenile|literal translation (also shows on LED ticker)
 |ピアノ協奏曲第１番”蠍火”|Scorpion Fire, Sasoribi|literal translation of 蠍火, romanisation of 蠍火|
 |子供の落書き帳|Children's Sketchbook|English title, also shows on LED ticker|
 |天空の夜明け|tenkuu, Cuvelia|romanisation of 天空, artist name|
+|黒髪乱れし修羅となりて|Kurokami, Nadeshiko Metal|first two characters, pop'n genre|
 
 Below is a list of songs commonly referred to using part of the title - often the most notable word or the English part.
 
@@ -35,6 +29,16 @@ Below is a list of songs commonly referred to using part of the title - often th
 |Colorful Cookie|Cookie||
 |Scripted Connection⇒|Scripted||
 |The Sampling Paradise|Sampling||
+
+Sometimes referred to using the genre from pop'n music [*]:
+|Official|Alternatives|Notes|
+|---|---|---|
+|neu|niente||
+|ƒƒƒƒƒ (fffff)|HARD Pf||
+|少年は空を辿る|murakumo||
+|凛として咲く花の如く|Nadeshiko Rock||
+|音楽|ongaku, silent|romanized title, pop'n genre|
+|シュレーディンガーの猫 (Schrödinger's cat)|TOY CONTEMPORARY, TOYCON||
 
 Prim songs deserve their own table:
 
