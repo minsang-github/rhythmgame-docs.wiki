@@ -18,7 +18,8 @@ In no particular order:
 |子供の落書き帳|Children's Sketchbook|English title, also shows on LED ticker|
 |天空の夜明け|tenkuu, Cuvelia|romanisation of 天空, artist name|
 |黒髪乱れし修羅となりて|Kurokami, Nadeshiko Metal|first two characters, pop'n genre|
-|龍と少女とデコヒーレンス|decoherence|title / LED ticker]
+|龍と少女とデコヒーレンス|decoherence|title / LED ticker|
+|お菓子の王国|candy kingdom|literal translation|
 
 Below is a list of songs commonly referred to using part of the title - often the most notable word or the English part.
 
@@ -30,6 +31,7 @@ Below is a list of songs commonly referred to using part of the title - often th
 |Colorful Cookie|Cookie||
 |Scripted Connection⇒|Scripted||
 |The Sampling Paradise|Sampling||
+|PARANOiA ～HADES～|Hades|To differentiate from other Paranoia remixes|
 
 Sometimes referred to using the genre from pop'n music [*]:
 
