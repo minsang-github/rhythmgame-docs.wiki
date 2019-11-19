@@ -23,7 +23,7 @@ In no particular order:
 |廿|twenty|literal translation|
 |轟け！恋のビーンボール！！|beanball|literal translation|
 |超青少年ノ為ノ超多幸ナ超古典的超舞曲|very juvenile|literal translation (also shows on LED ticker)
-|ピアノ協奏曲第１番”蠍火”|Scorpion Fire,Sasoribi|literal translation of 蠍火, romanization of 蠍火|
+|ピアノ協奏曲第１番”蠍火”|Scorpion Fire, Sasoribi|literal translation of 蠍火, romanization of 蠍火|
 
 Notes
 * pop'n genre name - in older versions of pop'n music, songs were listed with their genre in the song selection. Notable songs from pop'n are often referred to by their genre instead of the song title.
