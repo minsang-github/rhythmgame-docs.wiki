@@ -3,6 +3,8 @@ In no particular order:
 |Official|Alternatives|Notes|
 |---|---|---|
 |Blue River|COWBOY|pop'n genre name|
+|灼熱Beach Side Bunny|BSB|often abbreviated to differentiate from LTR|
+|灼熱 Pt.2 Long Train Running|LTR|abbreviated title|
 |neu|niente|pop'n genre name|
 |Fascination MAXX|faxx|shortened nick name|
 |ƒƒƒƒƒ (fffff)|HARD Pf|pop'n genre name|
