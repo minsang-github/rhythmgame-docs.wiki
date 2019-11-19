@@ -22,6 +22,7 @@ In no particular order:
 |†渚の小悪魔ラヴリィ～レイディオ†|koakuma|romanization of 悪魔|
 |廿|twenty|literal translation|
 |轟け！恋のビーンボール！！|beanball|literal translation|
+|超青少年ノ為ノ超多幸ナ超古典的超舞曲|juvenile|literal translation (also shows on LED ticker)
 
 Notes
 * pop'n genre name - in older versions of pop'n music, songs were listed with their genre in the song selection. Notable songs from pop'n are often referred to by their genre instead of the song title.
