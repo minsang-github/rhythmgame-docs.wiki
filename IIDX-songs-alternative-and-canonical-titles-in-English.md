@@ -1,1 +1,1 @@
-`https://github.com/minsangkim89/rhythmgame-docs/wiki/English-nicknames-for-IIDX-charts`
+[https://github.com/minsangkim89/rhythmgame-docs/wiki/English-nicknames-for-IIDX-charts](https://github.com/minsangkim89/rhythmgame-docs/wiki/English-nicknames-for-IIDX-charts)
