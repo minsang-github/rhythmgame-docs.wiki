@@ -5,6 +5,7 @@ In no particular order:
 |Blue River|COWBOY|pop'n genre name|
 |灼熱Beach Side Bunny|BSB|often abbreviated to differentiate from LTR|
 |灼熱 Pt.2 Long Train Running|LTR|abbreviated title|
+|X-DEN|kaiden|X is Greek letter chi (kai)|
 |neu|niente|pop'n genre name|
 |Fascination MAXX|faxx|shortened nick name|
 |ƒƒƒƒƒ (fffff)|HARD Pf|pop'n genre name|
