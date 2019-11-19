@@ -20,11 +20,9 @@ In no particular order:
 |音楽|ongaku, silent|romanized title, pop'n genre|
 |†渚の小悪魔ラヴリィ～レイディオ†|koakuma|romanisation of 悪魔|
 |廿|twenty|literal translation|
-|轟け！恋のビーンボール！！|beanball|literal translation|
 |超青少年ノ為ノ超多幸ナ超古典的超舞曲|very juvenile|literal translation (also shows on LED ticker)
 |ピアノ協奏曲第１番”蠍火”|Scorpion Fire, Sasoribi|literal translation of 蠍火, romanisation of 蠍火|
 |子供の落書き帳|Children's Sketchbook|English title, also shows on LED ticker|
-|狂イ咲ケ焔ノ華|goth Prim|Goth genre song by Prim to differentiate from other Prim songs|
 |天空の夜明け|tenkuu, Cuvelia|romanisation of 天空, artist name|
 
 Below is a list of songs commonly referred to using part of the title - often the most notable word or the English part.
@@ -37,6 +35,14 @@ Below is a list of songs commonly referred to using part of the title - often th
 |Colorful Cookie|Cookie||
 |Scripted Connection⇒|Scripted||
 |The Sampling Paradise|Sampling||
+
+Prim songs deserve their own table:
+
+|Official|Alternatives|Notes|
+|---|---|---|
+|轟け！恋のビーンボール！！|beanball, baseball Prim||
+|狂イ咲ケ焔ノ華|Goth Prim||
+
 
 Nicknames for Black Another charts.
 
