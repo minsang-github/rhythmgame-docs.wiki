@@ -7,6 +7,7 @@ In no particular order:
 |灼熱 Pt.2 Long Train Running|LTR|abbreviated title|
 |X-DEN|kaiden|X is Greek letter chi (kai)|
 |neu|niente|pop'n genre name|
+|perditus†paradisus|perditus, pp|shortened title|
 |Fascination MAXX|faxx|shortened nick name|
 |ƒƒƒƒƒ (fffff)|HARD Pf|pop'n genre name|
 |少年は空を辿る|murakumo|pop'n genre name|
