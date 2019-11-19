@@ -10,6 +10,7 @@
 |黒髪乱れし修羅となりて|Nadeshiko Metal, Kurokami|pop'n genre name, romanization of first word|
 |疾風迅雷|Kumokiri, Shippuu|artist name, rominization of first two characters|
 |共鳴遊戯の華|Naikara|notable part from lyrics|
+|駅猫のワルツ|ekineko, station cat|first two characters, literal translation of former|
 
 Notes
 * pop'n genre name - in older versions of pop'n music, songs were listed with their genre instead of their song title.
