@@ -44,6 +44,7 @@ Prim songs deserve their own table:
 |狂イ咲ケ焔ノ華|Goth Prim||
 |恋する☆宇宙戦争っ!!|Space Prim||
 |それは花火のような恋|Boy Prim|from BGA art|
+|表裏一体！？怪盗いいんちょの悩み♥|Thief Prim, kaitou Prim|TL note: kaitou means thief|
 
 Nicknames for Black Another charts.
 
