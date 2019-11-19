@@ -43,7 +43,7 @@ Prim songs deserve their own table:
 |轟け！恋のビーンボール！！|beanball, baseball Prim||
 |狂イ咲ケ焔ノ華|Goth Prim||
 |恋する☆宇宙戦争っ!!|Space Prim||
-
+|それは花火のような恋|Boy Prim|from BGA art|
 
 Nicknames for Black Another charts.
 
