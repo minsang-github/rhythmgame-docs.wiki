@@ -19,7 +19,7 @@ In no particular order:
 |天空の夜明け|tenkuu, Cuvelia|romanisation of 天空, artist name|
 |黒髪乱れし修羅となりて|Kurokami, Nadeshiko Metal|first two characters, pop'n genre|
 |龍と少女とデコヒーレンス|decoherence|title / LED ticker|
-|お菓子の王国|candy kingdom|literal translation|
+|お菓子の王国|candy kingdom|literal translation / LED ticker|
 
 Below is a list of songs commonly referred to using part of the title - often the most notable word or the English part.
 
