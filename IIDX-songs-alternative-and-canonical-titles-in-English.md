@@ -4,6 +4,7 @@ In no particular order:
 |---|---|---|
 |Blue River|COWBOY|pop'n genre name|
 |neu|niente|pop'n genre name|
+|Fascination MAXX|faxx|shortened nick name|
 |ƒƒƒƒƒ (fffff)|HARD Pf|pop'n genre name|
 |少年は空を辿る|murakumo|pop'n genre name|
 |シュレーディンガーの猫 (Schrödinger's cat)|TOY CONTEMPORARY, TOYCON|pop'n genre name|
@@ -14,6 +15,9 @@ In no particular order:
 |駅猫のワルツ|ekineko, station cat|first two characters, literal translation of former|
 |ワルツ第17番 ト短調 "大犬のワルツ"|VALSE, big dog waltz|genre name, literal translation|
 |音楽|ongaku, silent|romanized title, pop'n genre|
+|†渚の小悪魔ラヴリィ～レイディオ†|koakuma|romanization of 悪魔|
+|廿|twenty|literal translation|
+|轟け！恋のビーンボール！！|beanball|literal translation|
 
 Notes
 * pop'n genre name - in older versions of pop'n music, songs were listed with their genre in the song selection. Notable songs from pop'n are often referred to by their genre instead of the song title.
