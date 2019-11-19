@@ -5,15 +5,15 @@ In no particular order:
 |灼熱Beach Side Bunny|BSB|often abbreviated to differentiate from LTR|
 |灼熱 Pt.2 Long Train Running|LTR|abbreviated title|
 |X-DEN|kaiden|X is Greek letter chi (kai)|
-|neu|niente|pop'n genre name|
-|perditus†paradisus|perditus, pp|shortened title|
+|neu|niente|pop'n genre|
+|perditus†paradisus|perditus, pp||
 |Fascination MAXX|faxx|shortened nick name|
-|ƒƒƒƒƒ (fffff)|HARD Pf|pop'n genre name|
-|少年は空を辿る|murakumo|pop'n genre name|
-|シュレーディンガーの猫 (Schrödinger's cat)|TOY CONTEMPORARY, TOYCON|pop'n genre name|
-|凛として咲く花の如く|Nadeshiko Rock|pop'n genre name|
-|黒髪乱れし修羅となりて|Nadeshiko Metal, Kurokami|pop'n genre name, romanization of first word|
-|疾風迅雷|Kumokiri, Shippuu|artist name, rominization of 疾風|
+|ƒƒƒƒƒ (fffff)|HARD Pf|pop'n genre|
+|少年は空を辿る|murakumo|pop'n genre|
+|シュレーディンガーの猫 (Schrödinger's cat)|TOY CONTEMPORARY, TOYCON|pop'n genre|
+|凛として咲く花の如く|Nadeshiko Rock|pop'n genre|
+|黒髪乱れし修羅となりて|Nadeshiko Metal, Kurokami|pop'n genre, romanization of first word|
+|疾風迅雷|Kumokiri, Shippuu, Lightning Speed|artist name, rominization of 疾風, LED ticker text|
 |共鳴遊戯の華|Naikara|notable part from lyrics|
 |駅猫のワルツ|ekineko, station cat|first two characters, literal translation of former|
 |ワルツ第17番 ト短調 "大犬のワルツ"|VALSE, big dog waltz|genre name, literal translation|
@@ -37,18 +37,24 @@ Below is a list of songs commonly referred to using part of the title - often th
 |Scripted Connection⇒|Scripted||
 |The Sampling Paradise|Sampling||
 
-List of nick names derived from jokes.
+Nicknames for Black Another charts.
+
+|Official|Alternatives|Notes|
+|---|---|---|
+|卑弥呼 (Black Another)|bimiko||
+|MENDES (Black Another)|blendes||
+|ICARUS†|bicarus||
+|Blue Rain†|Black Rain||
+
+
+List of nicknames derived from jokes.
 
 |Official|Alternatives|Notes|
 |---|---|---|
 |ΕΛΠΙΣ (ELPIS)|eanie||
-|卑弥呼 (Black Another)|bimiko||
-|MENDES (Black Another)|blendes||
-|ICARUS†|bicarus||
 |Initiation|forever|from lyrics|
 |千年ノ理|semen|keming|
 
 
-
 Notes
-* pop'n genre name - in older versions of pop'n music, songs were listed with their genre in the song selection. Notable songs from pop'n are often referred to by their genre instead of the song title.
+* pop'n genre - in older versions of pop'n music, songs were listed with their genre in the song selection. Notable songs from pop'n are often referred to by their genre instead of the song title.
