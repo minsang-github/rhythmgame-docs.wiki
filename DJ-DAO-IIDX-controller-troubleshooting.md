@@ -44,6 +44,9 @@ If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD
 
 * Are you having trouble disconnecting the wires from switches? The spade connector on quick-release *may* have a small lever that releases the grip. Not all connectors have it, keep in mind.
 
+## Turntable making grinding noises
+Turntable getting stuck when rotating around a certain point. Basically the silver ring around the platter can end up slightly off center which causes the physical turntable to rub up against it. To fix it you just have to firmly push on the silver ring to push it in a direction and center it, no need to open up the controller or anything.
+
 ## FAQ:
 Q: Do I need joy2key still?
 
