@@ -68,3 +68,7 @@ A: Buy an arcin or use other PCBs. Dao PCBs aren't great for fast scratches.
 Q: AHH! Did I brick my controller when flashing the firmware?
 
 A: Check the FAQ at the bottom of the link in #3 ("How to deal with upgrade fail"). You can recover it.
+
+Q: My turntable sticker keeps falling off!
+
+A: Use [Scotch Brand x 0.5-inch, Clear, 72 Scotch Restickable Mini Tabs, 0.5"x0.5", (R103)](https://www.amazon.com/gp/product/B004NNEI94)
