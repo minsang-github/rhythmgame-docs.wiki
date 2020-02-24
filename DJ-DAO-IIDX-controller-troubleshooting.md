@@ -71,4 +71,4 @@ A: Check the FAQ at the bottom of the link in #3 ("How to deal with upgrade fail
 
 Q: My turntable sticker keeps falling off!
 
-A: Use [Scotch Brand x 0.5-inch, Clear, 72 Scotch Restickable Mini Tabs, 0.5"x0.5", (R103)](https://www.amazon.com/gp/product/B004NNEI94)
+A: Use [Scotch Brand x 0.5-inch, Clear, 72 Scotch Restickable Mini Tabs, 0.5"x0.5", (R103)](https://www.amazon.com/gp/product/B004NNEI94). You'll need several of them for a good seal, but it comes in a pack of 72 for about $3.
