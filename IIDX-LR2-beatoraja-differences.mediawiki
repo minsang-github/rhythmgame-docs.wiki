@@ -343,7 +343,7 @@
 
 beatoraja 7key (NORMAL judge):
 
-* PGREAT = -20 +20
+* PGREAT: -20 +20 ms
 * GREAT: -60 +60
 * GOOD: -150 +150
 * BAD: -280 +220
