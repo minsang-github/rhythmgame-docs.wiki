@@ -352,13 +352,8 @@ beatoraja 7key (NORMAL judge):
 * long notes: significantly larger ({-120, 120}, {-160, 160}, {-200, 200}, {-280, 220}})
 * long scratch notes: add -10 +10 to each end of long note window
 
-Compared to LR2, beatoraja has the following differences:
-* Empty poors are possible after a note. (This exists in IIDX as well, but not LR2)
-* Some notes have slightly larger timing windows than LR2:
-** scratches
-** CN notes
-** The difference about 1ms, compared to LR2 easy judge.
-* 5 key mode has significantly tighter timing windows, like 5 key beatmania
+* In beatoraja, empty poors are possible after a note. (This exists in IIDX , but not LR2)
+
 
 ==Now what?==
 If you like to use LR2 timing and gauge for everything, check out [https://github.com/wcko87/lr2oraja/ LR2oraja ].
