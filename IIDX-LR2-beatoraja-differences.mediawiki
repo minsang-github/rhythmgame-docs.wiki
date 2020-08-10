@@ -299,6 +299,8 @@ http://2nd.geocities.jp/yoshi_65c816/bms/LR2.html
 
 https://lntakeshi.hateblo.jp/entry/2017/05/19/002127
 
+https://github.com/exch-bms2/beatoraja/blob/master/src/bms/player/beatoraja/play/GaugeProperty.java
+
 https://github.com/exch-bms2/beatoraja/blob/master/src/bms/player/beatoraja/play/GrooveGauge.java
 
 https://github.com/exch-bms2/beatoraja/blob/master/src/bms/player/beatoraja/play/JudgeProperty.java
