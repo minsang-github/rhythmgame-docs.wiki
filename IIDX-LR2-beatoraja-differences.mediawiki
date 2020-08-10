@@ -272,38 +272,69 @@
 
 ==DAN gauge adjustment==
 
-{| class="wikitable" style="text-align:center;"
-{| class="wikitable" style="text-align:center;"
-|-
-! Gauge left %
+{| class="wikitable" 
+|- style="text-align:center;"
+! rowspan="2" style="text-align:left;" | Remaining Life
 ! colspan="3" | LR2
 ! colspan="3" | IIDX
-|-
-|- style="text-align:left;"
-| 
+! colspan="3" | Beatoraja
+|- style="text-align:center;"
 | BD
 | PR
-| 空P
+| KP
 | BD
 | PR
-| 空P
+| KP
+| BD
+| PR
+| KP
 |-
-| style="text-align:right;" | >30
+| >30
 | -2
 | -3
 | -2
 | -1.5
 | -2.5
 | -1.5
+| -1.5
+| -3
+| -1.5
 |-
-| style="text-align:right;" | <30
+| <30
+| rowspan="6" | -1.2
+| rowspan="6" | -1.8
+| rowspan="6" | -1.2
+| rowspan="6" | -0.75
+| rowspan="6" | -1.25
+| rowspan="6" | -0.75
+| -1.5
+| -3
+| -1.5
+|-
+| 25
 | -1.2
+| -2.4
+| -1.2
+|-
+| 20
+| -1.05
+| -2.1
+| -1.05
+|-
+| 15
+| -0.9
 | -1.8
-| -1.2
+| -0.9
+|-
+| 10
 | -0.75
-| -1.25
+| -1.5
 | -0.75
 |-
+| 5
+| -0.6
+| -1.2
+| -0.6
 |}
 
 * Again, most DAN courses are tagged to enable LR2 DAN gauge in beatoraja.
