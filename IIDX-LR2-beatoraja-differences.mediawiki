@@ -173,7 +173,7 @@
 
 * T = Total value, n = number of notes
 * These are for 7key and 14key modes; other modes in beatoraja have different values.
-* beatoraja DAN gauge has been updated to be the same as LR2 DAN gauge.
+* Most DAN courses are tagged to enable LR2 DAN gauge in beatoraja (gauge_lr2).
 * ※1  In LR2, low T and low n leads to increased damage when on hard gauge
 * ※2  In beatoraja, exhard and hard gauge increases at a lower rate when total is lower (under 250). If T is under 100 (like ★4Liberte) the gauge never increases.
 
@@ -281,7 +281,7 @@
 |-
 |}
 
-* Again, beatoraja DAN gauge is now the same as LR2.
+* Again, most DAN courses are tagged to enable LR2 DAN gauge in beatoraja.
 
 ==Timing window==
 
