@@ -207,7 +207,7 @@
 {| class="wikitable" style="text-align:center;"
 {| class="wikitable" style="text-align:center;"
 |-
-! Gauge left %
+! Remaining life
 ! colspan="3" | LR2
 ! colspan="3" | IIDX
 ! colspan="3" | beatoraja
