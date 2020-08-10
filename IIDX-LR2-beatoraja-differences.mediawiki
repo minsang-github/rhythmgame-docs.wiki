@@ -341,6 +341,17 @@
 
 ==Timing window==
 
+beatoraja 7key (NORMAL judge):
+
+* PGREAT = -20 +20
+* GREAT: -60 +60
+* GOOD: -150 +150
+* BAD: -280 +220
+* POOR: -150 +500
+* scratch notes: add -10 +10 to each end of the window
+* long notes: significantly larger ({-120, 120}, {-160, 160}, {-200, 200}, {-280, 220}})
+* long scratch notes: add -10 +10 to each end of long note window
+
 Compared to LR2, beatoraja has the following differences:
 * Empty poors are possible after a note. (This exists in IIDX as well, but not LR2)
 * Some notes have slightly larger timing windows than LR2:
