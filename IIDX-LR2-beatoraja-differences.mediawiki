@@ -1,4 +1,4 @@
-# Gauge types
+==Gauge types==
 
 	PGREAT	GREAT	GOOD	BAD	POOR	空POOR
 BEATORAJA/AEASY	T/n	T/n	T/n/2	-1.5	-3	-0.5
@@ -19,7 +19,8 @@ T = Total value, n = number of notes
 ※1  In LR2, low T and low n leads to increased damage when on hard gauge
 ※2  In beatoraja, exhard and hard gauge increases at a lower rate when total is lower (under 250). If T is under 100 (like ★4Liberte) the gauge never increases.
 
-# Hard gauge adjustment:
+==Hard gauge adjustment==
+
 
 Gauge left %	LR2	beatoraja	IIDX
 	BD	PR	KP	BD	PR	KP	BD	PR	KP
@@ -33,14 +34,14 @@ Gauge left %	LR2	beatoraja	IIDX
 •	In IIDX and LR2, the gauge decreases at a lower rate when the gauge is at or below 30%
 •	In beatoraja, this is more of a gradual decrease from 50% and down
 
-# Timing window
+==Timing window==
 
 Compared to LR2, beatoraja has the following differences:
 * Empty poors are possible after a note. (This exists in IIDX as well, but not LR2)
 * Some notes have slightly larger timing windows than LR2:
-    * scratches
-    * CN notes
-    * The difference about 1ms, compared to LR2 easy judge.
+** scratches
+** CN notes
+** The difference about 1ms, compared to LR2 easy judge.
 * 5 key mode has significantly tighter timing windows, like 5 key beatmania
 
 From https://gall.dcinside.com/board/view/?id=rhythmgame&no=9915865
