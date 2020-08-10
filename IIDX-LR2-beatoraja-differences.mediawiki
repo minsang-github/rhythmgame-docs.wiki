@@ -353,7 +353,7 @@ beatoraja 7key (NORMAL judge):
 * long scratch notes: add -10 +10 to each end of long note window
 
 * In beatoraja, empty poors are possible after a note. (This exists in IIDX , but not LR2)
-
+* LR2 PGREAT window in EASY judge is +-21ms, so beatoraja is very slightly tighter - at least for the notes.
 
 ==Now what?==
 If you like to use LR2 timing and gauge for everything, check out [https://github.com/wcko87/lr2oraja/ LR2oraja ].
