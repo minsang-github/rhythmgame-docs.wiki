@@ -231,5 +231,7 @@ Compared to LR2, beatoraja has the following differences:
 ** The difference about 1ms, compared to LR2 easy judge.
 * 5 key mode has significantly tighter timing windows, like 5 key beatmania
 
-From https://gall.dcinside.com/board/view/?id=rhythmgame&no=9915865
+From
+http://2nd.geocities.jp/yoshi_65c816/bms/LR2.html
+https://lntakeshi.hateblo.jp/entry/2017/05/19/002127
 
