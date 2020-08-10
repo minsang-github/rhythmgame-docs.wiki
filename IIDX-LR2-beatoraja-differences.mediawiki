@@ -281,6 +281,8 @@
 |-
 |}
 
+* Again, beatoraja DAN gauge is now the same as LR2.
+
 ==Timing window==
 
 Compared to LR2, beatoraja has the following differences:
