@@ -281,13 +281,13 @@
 |- style="text-align:center;"
 | BD
 | PR
-| KP
+| 空P
 | BD
 | PR
-| KP
+| 空P
 | BD
 | PR
-| KP
+| 空P
 |-
 | >30
 | -2
