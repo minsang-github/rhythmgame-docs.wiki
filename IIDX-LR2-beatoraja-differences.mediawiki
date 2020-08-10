@@ -356,6 +356,11 @@ beatoraja 7key (NORMAL judge):
 * LR2 PGREAT window in EASY judge is +-21ms
 
 ==Now what?==
+
+If you are playing BMS DAN courses, the differences are negligible since beatoraja will switch to LR2 gauge (for "fairness").
+
+If you are playing difficulty tables, your experience will differ from others, since difficulty tables are rated using LR2. This is especially evidence when trying to hard clear something, since beatoraja hard gauge seemingly lasts forever in <20% range.
+
 If you like to use LR2 timing and gauge for everything, check out [https://github.com/wcko87/lr2oraja/ LR2oraja ].
 
 ==References==
