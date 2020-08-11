@@ -1,6 +1,10 @@
 ==Gauge types==
 
-Notes: T = Total value, n = number of notes, a = a function of total note count in IIDX, but depends on chart
+Notes
+
+* T = Total value
+* n = number of notes
+* a = a function of total note count in IIDX, but depends on chart
 
 {| class="wikitable" 
 |-
