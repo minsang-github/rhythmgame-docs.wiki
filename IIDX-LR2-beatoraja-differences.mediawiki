@@ -379,14 +379,12 @@
 | 
 |}
 
+Special rules for beatoraja:
 * scratch notes: add -10 +10 to each end of the window
 * long notes: significantly larger ({-120, 120}, {-160, 160}, {-200, 200}, {-280, 220}})
 * long scratch notes: add -10 +10 to each end of long note window
-
 * EASY gauge stated above. VERYEASY is 25% wider, NORMAL is 25% narrower, HARD is 50% narrower, and so on.
-
 * In beatoraja, empty poors are possible after a note. (This exists in IIDX , but not LR2)
-* LR2 PGREAT window in EASY judge is +-21ms
 
 ==Now what?==
 
