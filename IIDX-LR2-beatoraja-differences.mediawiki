@@ -395,7 +395,7 @@ Special rules for beatoraja:
 
 ==Now what?==
 
-If you are playing BMS DAN courses, the differences are small since beatoraja will switch to LR2 gauge (for "fairness"). Timing is different though; with a wider GOOD window you are more likely to survive the DAN gauge.
+If you are playing BMS DAN courses, the gauge differences are small since beatoraja will switch to LR2 gauge (for "fairness"). Timing is different though; with a wider GOOD window you are more likely to survive the DAN gauge.
 
 If you are playing difficulty tables, your experience will differ from others, since difficulty tables are rated using LR2. Tables are usually rated on easy or normal gauge. Even if you ignore the differences in timing, no direct comparison can be made between LR2 groove gauge and beatoraja groove gauge, since their calculation methods are different. On survival gauges though, beatoraja is always easier than LR2, so you should keep that in mind.
 
