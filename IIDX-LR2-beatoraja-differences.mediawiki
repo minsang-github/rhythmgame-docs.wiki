@@ -341,16 +341,19 @@
 
 ==Timing window==
 
-beatoraja 7key (NORMAL judge):
+beatoraja 7key (EASY judge):
 
 * PGREAT: -20 +20 ms
 * GREAT: -60 +60
 * GOOD: -150 +150
 * BAD: -280 +220
 * POOR: -150 +500
+
 * scratch notes: add -10 +10 to each end of the window
 * long notes: significantly larger ({-120, 120}, {-160, 160}, {-200, 200}, {-280, 220}})
 * long scratch notes: add -10 +10 to each end of long note window
+
+* EASY gauge stated above. VERYEASY is 25% wider, NORMAL is 25% narrower, HARD is 50% narrower, and so on.
 
 * In beatoraja, empty poors are possible after a note. (This exists in IIDX , but not LR2)
 * LR2 PGREAT window in EASY judge is +-21ms
