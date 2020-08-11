@@ -381,7 +381,7 @@ Notes
 | ±33.33
 | ±116.67
 | ±283.33
-| 
+| ? (needs update)
 |}
 
 All units in milliseconds. Positive means before the note, negative is after the note.
