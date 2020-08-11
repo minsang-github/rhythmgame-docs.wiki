@@ -341,13 +341,43 @@
 
 ==Timing window==
 
-beatoraja 7key (EASY judge):
-
-* PGREAT: -20 +20 ms
-* GREAT: -60 +60
-* GOOD: -150 +150
-* BAD: -280 +220
-* POOR: -150 +500
+{| class="wikitable" 
+|-
+! 
+! PG
+! GR
+! GD
+! BD
+! PR
+|-
+| LR2 easy
+| ±22
+| ±60
+| ±120
+| ±200
+| +1000
+|-
+| LR2 normal
+| ±18
+| ±40
+| ±100
+| ±200
+| +1000
+|-
+| beatoraja easy
+| ±20
+| ±60
+| ±150
+| +220 -280
+| +500 -160
+|-
+| IDX
+| 
+| 
+| 
+| 
+| 
+|}
 
 * scratch notes: add -10 +10 to each end of the window
 * long notes: significantly larger ({-120, 120}, {-160, 160}, {-200, 200}, {-280, 220}})
@@ -368,8 +398,6 @@ If you like to use LR2 timing and gauge for everything, check out [https://githu
 
 ==References==
 
-http://2nd.geocities.jp/yoshi_65c816/bms/LR2.html
-
 https://lntakeshi.hateblo.jp/entry/2017/05/19/002127
 
 https://github.com/exch-bms2/beatoraja/blob/master/src/bms/player/beatoraja/play/GaugeProperty.java
@@ -377,3 +405,5 @@ https://github.com/exch-bms2/beatoraja/blob/master/src/bms/player/beatoraja/play
 https://github.com/exch-bms2/beatoraja/blob/master/src/bms/player/beatoraja/play/GrooveGauge.java
 
 https://github.com/exch-bms2/beatoraja/blob/master/src/bms/player/beatoraja/play/JudgeProperty.java
+
+https://ch.nicovideo.jp/mirai_s_bemani_blog/blomaga/ar1389382
