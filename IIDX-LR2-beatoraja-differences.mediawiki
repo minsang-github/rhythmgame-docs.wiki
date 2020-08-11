@@ -5,6 +5,7 @@ Notes
 * T = Total value in BMS
 * n = number of notes
 * a = a function of total note count in IIDX, but depends on chart
+* all units in %
 
 {| class="wikitable" 
 |-
