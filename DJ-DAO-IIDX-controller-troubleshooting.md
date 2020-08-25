@@ -19,18 +19,16 @@ This FAQ only covers the newer ones mentioned in A.
  
 3. Make sure you're on the latest firmware. See https://www.gamo2.com/en/firmware/ for instructions. v1.23 is the latest as of this writing. Some people swear by v1.22, that's fine too. Check their FAQ for details.
  
-4. Now that you upgraded the firmware, try switching game modes. See the link from #2 and look for "how to switch mode". You want to be in HID-light mode (#6 key lights up). A lot of people get stuck in the wrong mode (Infinitas or LR2) -- don't use those for IIDX. You'll need to remap your input again in tools.
+4. Now that you upgraded the firmware, try switching game modes. See the link from #3 and look for "how to switch mode". Make sure you're in the right mode. A lot of people get stuck in the wrong mode and get confused why the turntables aren't working. Once you're in the right mode, you'll need to remap your input again in tools.
  
 5. Open up USB game controllers control panel again. You should see a PS3Controller. Check that all your buttons work & spinning the analog causes the analog stick to move. If turntable is wonky, try flashing the new firmware again and see if that fixes it. If it's still weird, open up the controller and check the sensors are not out place & cables are all plugged in. It should look like this when TT is turned: https://youtu.be/6g771LxV6w8
  
 6. Get the latest tools and place into IIDX directory.
  
-7. Launch config.bat. In Buttons tab, map your buttons. Make sure that P1 TT +, P1 TT -, P1 TT +/-, P2 TT +, P2 TT -, P2 TT +/- are all BLANK. Do not use any of these for your controller.
+7. Launch tools config. In Buttons section, map your buttons. Make sure that P1 TT +, P1 TT -, P1 TT +/-, P2 TT +, P2 TT -, P2 TT +/- are all BLANK. Do not use any of these for your controller.
  
 8. Analogs. This is where you set up your turntable. Pick PS3Controller from the drop down. Pick X or Y from Control -- spin your turntable and see if it works as you expect. If the turntables spin the wrong way, you're in Infinitas mode. If none of them make the circle turn, you might be in LR2 mode.
  
-9. Map your Lights if you want to. Select a device from Device drop-down, pick PS3Controller, and set up your HID lights.
-
 Still not working? Check your wiring - see below.
 
 Last resort: get a replacement PCB
