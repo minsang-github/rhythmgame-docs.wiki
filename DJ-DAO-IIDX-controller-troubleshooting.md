@@ -5,8 +5,8 @@ Dao produced multiple generations of PCB (logic board inside your controller). L
  
 A. New "2014" version PCBs. These are black in color and has this written: SS001 V0.x or SS001 V1.x (where x is a number). Has upgradable firmware.
  
-B. Older PCBs. These are green. This is not covered here. I recommend that you get a new PCB if you're having trouble with these. Dao sells an "upgrade" kit, or buy an arcin.
- 
+B. Older PCBs. These are green. This is not covered here. I recommend that you get a new PCB if you're having trouble with these (see below)
+
 This FAQ only covers the newer ones mentioned in A.
  
 ## Troubleshooting your DAO, follow in order without skipping steps:
@@ -23,11 +23,9 @@ This FAQ only covers the newer ones mentioned in A.
  
 5. Open up USB game controllers control panel again. You should see a PS3Controller. Check that all your buttons work & spinning the analog causes the analog stick to move. If turntable is wonky, try flashing the new firmware again and see if that fixes it. If it's still weird, open up the controller and check the sensors are not out place & cables are all plugged in. It should look like this when TT is turned: https://youtu.be/6g771LxV6w8
  
-6. Get the latest tools and place into IIDX directory.
+6. Launch tools config. In Buttons section, map your buttons. Make sure that P1 TT +, P1 TT -, P1 TT +/-, P2 TT +, P2 TT -, P2 TT +/- are all BLANK. Do not use any of these for your controller.
  
-7. Launch tools config. In Buttons section, map your buttons. Make sure that P1 TT +, P1 TT -, P1 TT +/-, P2 TT +, P2 TT -, P2 TT +/- are all BLANK. Do not use any of these for your controller.
- 
-8. Analogs. This is where you set up your turntable. Pick PS3Controller from the drop down. Pick X or Y from Control -- spin your turntable and see if it works as you expect. If the turntables spin the wrong way, you're in Infinitas mode. If none of them make the circle turn, you might be in LR2 mode.
+7. Analogs. This is where you set up your turntable. Pick PS3Controller from the drop down. Pick X or Y from Control -- spin your turntable and see if it works as you expect. If the turntables spin the wrong way, you're in Infinitas mode. If none of them make the circle turn, you might be in LR2 mode.
  
 Still not working? Check your wiring - see below.
 
@@ -46,11 +44,10 @@ If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD
 Turntable getting stuck when rotating around a certain point. Basically the silver ring around the platter can end up slightly off center which causes the physical turntable to rub up against it. To fix it you just have to firmly push on the silver ring to push it in a direction and center it, no need to open up the controller or anything.
 
 ## FAQ:
-Q: Do I need joy2key still?
+Q: Do I need joy2key?
 
-A: If you're on the latest firmware, no.
+A: No, do not use joy2key unless you're trying to play a game that doesn't have gamepad support.
  
-
 Q: I can't switch modes? What are modes? Is it edible?
 
 A: Follow #3 and #4.
@@ -61,7 +58,7 @@ A: Follow #7 and #8.
  
 Q: Turntable just drops really fast scratches // turntable "deadzone" is too large
 
-A: Buy an arcin or use other PCBs. Dao PCBs aren't great for fast scratches.
+A: Buy an arcin or use other PCBs. Dao PCBs aren't great for fast scratches. This happens more often on full-size turntables (PEE, RES, RED) as Dao's firmware is calibrated for smaller turntables.
  
 Q: AHH! Did I brick my controller when flashing the firmware?
 
