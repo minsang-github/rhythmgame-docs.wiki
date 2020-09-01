@@ -11,7 +11,7 @@ This FAQ only covers the newer ones mentioned in A.
  
 ## Troubleshooting your DAO, follow in order without skipping steps:
  
-0. Have you ever installed a driver to make PS3/4 DualShock controllers work on your PC? If so, uninstall them right now. They tend to cause trouble with other controllers.
+0. Have you ever installed a driver to make PS3/4 DualShock controllers work on your PC? If so, uninstall them right now. They tend to cause trouble with other controllers. Also please please please turn off joy2key if you have it running.
  
 1. Plug in both red & black USB cable into USB ports in the rear of your computer. Alternatively, use a POWERED USB 2.0 hub. If your USB hub plugs into the wall socket ("mains"), it's powered. If it doesn't, you have the wrong hub.
  
