@@ -5,7 +5,7 @@ Dao produced multiple generations of PCB (logic board inside your controller). L
  
 A. New "2014" version PCBs. These are black in color and has this written: SS001 V0.x or SS001 V1.x (where x is a number). Has upgradable firmware.
  
-B. Older PCBs. These are green. You can't update firmware on this. This is not covered here. I recommend that you get a new PCB if you're having trouble with these.
+B. Older PCBs. These are green. This is not covered here. I recommend that you get a new PCB if you're having trouble with these. Dao sells an "upgrade" kit, or buy an arcin.
  
 This FAQ only covers the newer ones mentioned in A.
  
