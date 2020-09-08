@@ -4,12 +4,12 @@ ASIO-compatible hardware. While Asus Xonar AE is the only one that is officially
 
 Personally, I have only tested on Asus Xonar AE with the latest official drivers. This audio card is recognized by the game without any need for registry hacks.
 
-# Warning
+## Warning
 
 Before you go out and buy a sound card, be mindful that -
 
 * ASIO makes very little perceivable difference in rhythm games that can already use WASAPI
-* Many arcade games (cough) aren't usually happy about anything BUT on-board sound card
+* Many arcade games (cough) and old games aren't usually happy about anything BUT on-board sound card
 
 so think twice before you drop a lot of money on one.
 
