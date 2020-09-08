@@ -1,8 +1,8 @@
 # Prerequisite hardware
 
-ASIO-compatible hardware. While Asus Xonar AE is the only one that is officially supported by the game (as seen on ARESPEAR line of Konami gaming PCs -- also on Lightning arcade cabs), other ASIO capable audio devices may work. Check [this page](https://github.com/darekasan/inf_launch_ext/blob/master/asio.md) for compatibility reports from users, and how to "pretend" to the game that you have the Asus Xonar AE sound card.
+ASIO-compatible hardware. While Asus Xonar AE is the only one that is officially supported by the game (as seen on ARESPEAR line of Konami gaming PCs -- also on Lightning arcade cabs), other ASIO capable audio devices may work. Check [this page](https://github.com/darekasan/inf_launch_ext/blob/master/asio.md) for compatibility reports from users, and how to make registry modifications to "pretend" to the game that you have the Asus Xonar AE sound card.
 
-Personally, I have only tested on Asus Xonar AE with the latest official drivers.
+Personally, I have only tested on Asus Xonar AE with the latest official drivers. This audio card is recognized by the game without any need for registry hacks.
 
 # Step by step
 
