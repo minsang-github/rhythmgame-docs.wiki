@@ -4,6 +4,15 @@ ASIO-compatible hardware. While Asus Xonar AE is the only one that is officially
 
 Personally, I have only tested on Asus Xonar AE with the latest official drivers. This audio card is recognized by the game without any need for registry hacks.
 
+# Warning
+
+Before you go out and buy a sound card, be mindful that -
+
+* ASIO makes very perceivable difference
+* Many arcade games (cough) aren't usually happy about anything BUT on-board sound card
+
+so think twice before you drop a lot of money on one.
+
 # Step by step
 
 1. Launch PowerShell as administrator.
