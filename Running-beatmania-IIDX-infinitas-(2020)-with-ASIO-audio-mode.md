@@ -13,7 +13,7 @@ Personally, I have only tested on Asus Xonar AE with the latest official drivers
 1. Launch Infinitas using the shortcut; launch the game through the browser as usual.
 1. Instead of the game being launched, a PowerShell prompt will appear; pick 3 (ASIO).
 
-Notes:
+## Notes
 
 It seemed to me that the game assumes 48khz. When using 44.1khz, the game occasionally has audio glitches, delayed background music sync, or will have crackling sound - very, very minor though. To address this, I changed the following Asus's driver configuration app to 48khz:
 
