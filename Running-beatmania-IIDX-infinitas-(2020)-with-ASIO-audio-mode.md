@@ -1,6 +1,6 @@
 # Prerequisite hardware
 
-ASIO-compatible hardware. While Asus Xonar AE is the only one that is officially supported by the game (as seen on ARESPEAR line of Konami gaming PCs), other ASIO capable audio devices may work. Even some high end on-board sound controllers support ASIO these days... but YMMV, of course.
+ASIO-compatible hardware. While Asus Xonar AE is the only one that is officially supported by the game (as seen on ARESPEAR line of Konami gaming PCs -- also on Lightning arcade cabs), other ASIO capable audio devices may work. Even some high end on-board sound controllers support ASIO these days... but YMMV, of course.
 
 Personally, I have only tested on Asus Xonar AE with the latest official drivers.
 
