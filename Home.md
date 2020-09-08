@@ -1,1 +1,1 @@
-Welcome to the rhythmgame-docs wiki!
+Welcome to the rhythmgame-docs wiki! Pick a page from the right.
