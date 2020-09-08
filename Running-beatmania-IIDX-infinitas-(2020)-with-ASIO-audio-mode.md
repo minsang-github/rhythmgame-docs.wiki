@@ -15,10 +15,9 @@ Personally, I have only tested on Asus Xonar AE with the latest official drivers
 
 ## Notes
 
-It seemed to me that the game assumes 48khz. When using 44.1khz, the game occasionally has audio glitches, delayed background music sync, or will have crackling sound - very, very minor though. To address this, I changed the following Asus's driver configuration app to 48khz:
+The game uses 48kHz sampling rate. When using 44.1kHz, the game occasionally has audio glitches, delayed background music sync, or will have crackling sound - very, very minor though. For whatever reason, the game doesn't automatically switch to ASIO mode to 48kHz, at least on my Asus sound card. To address this, I manually changed the mode to 48kHz in Asus Sonic app:
 
 ![](https://raw.githubusercontent.com/minsang-github/rhythmgame-docs/master/res/asus_samplerate.png)
-
 
 ## What difference does ASIO make?
 
