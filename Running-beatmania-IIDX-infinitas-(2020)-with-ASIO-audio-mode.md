@@ -8,7 +8,7 @@ Personally, I have only tested on Asus Xonar AE with the latest official drivers
 
 Before you go out and buy a sound card, be mindful that -
 
-* ASIO makes very perceivable difference
+* ASIO makes very little perceivable difference in rhythm games that can already use WASAPI
 * Many arcade games (cough) aren't usually happy about anything BUT on-board sound card
 
 so think twice before you drop a lot of money on one.
