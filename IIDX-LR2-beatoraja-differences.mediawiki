@@ -245,7 +245,7 @@ Notes
 |-
 |}
 
- These are for 7key and 14key modes; other modes in beatoraja have different values.
+These are for 7key and 14key modes; other modes in beatoraja have different values.
 * ※0 When the gauge is low, the rate of decrease is lowered; see the two sections below.
 * ※1 In LR2, low T and low n leads to increased damage when on hard gauge
 * ※2 In beatoraja, exhard and hard gauge increases at a lower rate when total is lower (under 250). If T is under 100 (like ★4Liberte) the gauge never increases.
