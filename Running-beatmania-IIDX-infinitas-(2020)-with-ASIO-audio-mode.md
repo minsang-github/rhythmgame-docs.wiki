@@ -32,9 +32,3 @@ The game uses 48kHz sampling rate. When using 44.1kHz, the game occasionally has
 If you experience glitching, dropped audio, or sync issues in the game, try adjusting the buffer size. The default is 4ms which is the minimum supported by the card; 6ms or 8ms is probably more reasonable (at the cost of very slight audio delay). Right click on the tray icon for Asus Sonic Studio, Open ASIO, and adjust the latency.
 
 ![](https://raw.githubusercontent.com/minsang-github/rhythmgame-docs/f27101ed54afe6db7e94a2b5d93a1cb153c4d5d3/res/asus_asio.png)
-
-## What difference does ASIO make?
-
-In theory, lower audio latency.
-
-In reality - honestly, hard to perceive any difference between this and WASAPI exclusive mode.
