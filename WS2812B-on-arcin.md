@@ -17,6 +17,8 @@ How to wire it:
 * Connect pin #3 to 5V power to the light strip.
 * Leave pin #3 not connected.
 
+Additional notes:
+
 * If it doesn't power on, try switching around power and ground.
 * WS2812B is directional! Make sure you're connecting to data-in, not data-out.
 * You can also experiment with supplying additional power via a power supply.
