@@ -15,7 +15,7 @@ How to wire it:
 * Connect pin #1 to data in of the light strip.
 * Connect pin #2 to ground of the light strip.
 * Connect pin #3 to 5V power to the light strip.
-* Leave pin #3 not connected.
+* Leave pin #4 not connected.
 
 Additional notes:
 
