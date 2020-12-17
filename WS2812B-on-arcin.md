@@ -4,7 +4,7 @@ The LED strip must be:
 
 * 5V 
 * 3-pins (power, ground, data in)
-* Around less than 60 LEDs (YMMV of course. If you have more than this, it's fine, only the first few dozen will light up)
+* Not too long - there is a limit to how much current the board can supply. Only the first few dozen will light up if you have to many.
 
 How to wire it:
 
