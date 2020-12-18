@@ -1,12 +1,6 @@
 Some arcin firmwares (mine included) allows WS2812B to be controlled over button 9 pins.
 
-The LED strip must be:
-
-* 5V 
-* 3-pins (power, ground, data in)
-* Not too long - there is a limit to how much current the board can supply. Only the first few dozen will light up if you have to many.
-
-How to wire it:
+Wiring:
 
 ![](https://raw.githubusercontent.com/minsang-github/rhythmgame-docs/master/res/arcin_wiring.png)
 
@@ -21,4 +15,5 @@ Additional notes:
 
 * If it doesn't power on, try switching around power and ground.
 * WS2812B is directional! Make sure you're connecting to data-in, not data-out.
+* There is a limit to how much current the board can supply. Only the first few dozen will light up if you have to many.
 * You can also experiment with supplying additional power via a power supply.
