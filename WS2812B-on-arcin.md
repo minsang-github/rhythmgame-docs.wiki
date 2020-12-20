@@ -20,5 +20,6 @@ Additional notes:
 * There is a limit to how much current the board can supply. Only the first few dozen will light up if you have to many.
 * You can also experiment with supplying additional power via a power supply.
 
-Additional reference:
-https://github.com/FastLED/FastLED/wiki/Wiring-leds
+Additional references:
+
+* https://github.com/FastLED/FastLED/wiki/Wiring-leds
