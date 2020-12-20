@@ -16,10 +16,10 @@ Additional notes:
 * If it doesn't power on, try switching around power and ground.
 * WS2812B is directional! Make sure you're connecting to data-in, not data-out.
 * You only really need 10-12 lights to have a good & smooth looking "rainbow", as long you have a good way to diffuse them. The one in Dao controllers are perfectly fine.
-* In addition to LED strips, you can also by LEDs arranged in a ring.
+* Each LED takes about 30 microseconds to update. If you have 60 of them, then it's taking up 1.8 milliseconds of CPU time just to update the LED. If you are using 1000hz polling mode, the arcin can miss or delay a report by a few milliseconds. You should limit to 30 LEDs or so (=0.9ms).
 * There is a limit to how much current the board can supply. Only the first few dozen will light up if you have to many.
-* You can also experiment with supplying additional power via a power supply.
 
 Additional references:
 
+* https://github.com/FastLED/FastLED/wiki/Interrupt-problems
 * https://github.com/FastLED/FastLED/wiki/Wiring-leds
