@@ -1,6 +1,9 @@
 # DJ DAO IIDX controller troubleshooting guide
- 
+
 ## Before we begin: PCB variants
+
+Please note that this guide is for older Dao IIDX controllers - FPS, FP7, PEE, RES, RED. If you have a Phoenixwan - please contact Gamo2 support instead, they have a lot of undocumented features and firmware updates not available to the public that resolves various issues.
+
 Dao produced multiple generations of PCB (logic board inside your controller). Largely, there are two groups. Open up the back plate of your controller (it's magnetic - pull on the rubber feet) and take a look at the PCB...
  
 A. New "2014" version PCBs. These are black in color and has this written: SS001 V0.x or SS001 V1.x (where x is a number). Has upgradable firmware.
