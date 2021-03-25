@@ -56,7 +56,7 @@ A: Follow #3 and #4.
  
 Q: My turntable occasionally stops moving if I change directions.
 
-A: Follow #7 and #8.
+A: See "Additional notes on troubleshooting hardware issues"
  
 Q: Turntable just drops really fast scratches // turntable "deadzone" is too large
 
