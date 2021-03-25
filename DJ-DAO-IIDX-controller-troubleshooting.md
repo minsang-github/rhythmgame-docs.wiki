@@ -33,7 +33,7 @@ This FAQ only covers the newer ones mentioned in A.
 Still not working? Check your wiring - see below.
 
 Last resort: get a replacement PCB
-If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD plus expensive shipping), or get an arcin ($50 USD, incl shipping), or look into alternatives: USBemani, Arduino-based solutions, etc. Don't forget to check various sell/buy marketplaces for used items.
+If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD plus expensive shipping), or get an arcin ($50 USD, incl shipping), or look into alternatives, such as an Arduino. Don't forget to check various sell/buy marketplaces for used items.
  
 ## Additional notes on troubleshooting hardware issues
 
