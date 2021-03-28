@@ -57,12 +57,8 @@ Original source is [this image](https://www.gamo2.com/en/images/companies/1/ss00
 ## FAQ:
 Q: Do I need joy2key?
 
-A: No, do not use joy2key unless you're trying to play a game that doesn't have gamepad support.
- 
-Q: I can't switch modes? What are modes? Is it edible?
+A: No, do not use joy2key unless you're trying to play a game that doesn't have gamepad support. Don't use joy2key for IIDX or LR2.
 
-A: Follow #3 and #4.
- 
 Q: My turntable occasionally stops moving if I change directions.
 
 A: See "Additional notes on troubleshooting hardware issues"
