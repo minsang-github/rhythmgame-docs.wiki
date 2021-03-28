@@ -42,11 +42,6 @@ Original source is [this image](https://www.gamo2.com/en/images/companies/1/ss00
  
 7. Analogs. This is where you set up your turntable. Pick PS3Controller from the drop down. Pick X or Y from Control -- spin your turntable and see if it works as you expect. If the turntables spin the wrong way, you're in Infinitas mode. If none of them make the circle turn, you might be in LR2 mode.
  
-Still not working? Check your wiring - see below.
-
-Last resort: get a replacement PCB
-If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD plus expensive shipping), or get an arcin ($50 USD, incl shipping), or look into alternatives, such as an Arduino. Don't forget to check various sell/buy marketplaces for used items.
- 
 ## Additional notes on troubleshooting hardware issues
 
 * Opening it up: the bottom panel is attached using magnets. No screws required! Grab the rubber feet and pull it off.
@@ -56,6 +51,8 @@ If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD
 * Are you having trouble disconnecting the wires from switches? The spade connector on quick-release *may* have a small lever that releases the grip. Not all connectors have it, keep in mind.
 
 * Turntable getting stuck when rotating around a certain point - the silver ring around the platter can end up slightly off center which causes the physical turntable to rub up against it. To fix it you just have to firmly push on the silver ring to push it in a direction and center it, no need to open up the controller or anything.
+
+* Last resort: get a replacement PCB... If all fails, perhaps you need a new PCB. Get a replacement from Dao ($18.20 USD plus expensive shipping), or get an arcin ($50 USD, incl shipping), or look into alternatives, such as an Arduino. Don't forget to check various sell/buy marketplaces for used items.
 
 ## FAQ:
 Q: Do I need joy2key?
