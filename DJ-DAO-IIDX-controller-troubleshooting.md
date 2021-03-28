@@ -20,6 +20,7 @@ This FAQ only covers the newer ones mentioned in A.
     * Use HID-light for games requiring tools, and beatoraja.
 * Hold start+select+2 for a second to turn off all LEDs.
 * Hold start+select+7 to enable multifunction mode. When this is enabled, you can single tap select to emulate button 10 input, double tap to emulate button 11 input, and triple tap to emulate 10 and 11. This is useful for accessing E2 and E3 buttons in Infinitas, or VEFCT and Effect buttons in tools.
+* Unlike some controllers, these settings are permanent, even when you unplug the controller.
 
 Original source is [this image](https://www.gamo2.com/en/images/companies/1/ss001.png?1479545558251).
 
