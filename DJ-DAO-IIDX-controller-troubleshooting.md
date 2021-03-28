@@ -8,10 +8,21 @@ Dao produced multiple generations of PCB (logic board inside your controller). L
  
 A. New "2014" version PCBs. These are black in color and has this written: SS001 V0.x or SS001 V1.x (where x is a number). Has upgradable firmware.
  
-B. Older PCBs. These are green. This is not covered here. I recommend that you get a new PCB if you're having trouble with these (see below)
+B. Older PCBs. These are green in color, and lacks many features. This is NOT covered here. I recommend that you get a new PCB if you're having trouble with these - see bottom of this page.
 
 This FAQ only covers the newer ones mentioned in A.
- 
+
+## Key combinations and modes
+
+* Hold start+select+1 for a second to switch input modes. If button 2 blinks after doing this, you're in Infinitas mode. If button 4 blinks, you're in LR2 mode. If button 6 blinks, you're in HID-light mode.
+    * Use Infinitas mode for e-amusement cloud Infinitas.
+    * Use LR2 mode for LR2 (but not beatoraja)
+    * Use HID-light for games requiring tools, and beatoraja.
+* Hold start+select+2 for a second to turn off all LEDs.
+* Hold start+select+7 to enable multifunction mode. When this is enabled, you can single tap select to emulate button 10 input, double tap to emulate button 11 input, and triple tap to emulate 10 and 11. This is useful for accessing E2 and E3 buttons in Infinitas, or VEFCT and Effect buttons in tools.
+
+Original source is [this image](https://www.gamo2.com/en/images/companies/1/ss001.png?1479545558251).
+
 ## Troubleshooting your DAO, follow in order without skipping steps:
  
 0. Have you ever installed a driver to make PS3/4 DualShock controllers work on your PC? If so, uninstall them right now. They tend to cause trouble with other controllers. Also please please please turn off joy2key if you have it running.
