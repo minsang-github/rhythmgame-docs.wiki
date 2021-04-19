@@ -427,12 +427,19 @@ These are for 7key and 14key modes; other modes in beatoraja have different valu
 | ±200
 | +1000
 |-
-| beatoraja easy
+| beatoraja easy (notes)
 | ±20
 | ±60
 | ±150
 | +220 -280
 | +500 -150
+|-
+| beatoraja easy (turntable)
+| ±30
+| ±70
+| ±160
+| +230 -290
+| +500 -160
 |-
 | IIDX (most charts)
 | ±16.67
@@ -445,7 +452,6 @@ These are for 7key and 14key modes; other modes in beatoraja have different valu
 All units in milliseconds. Positive means before the note, negative is after the note.
 
 Special rules for beatoraja easy judge:
-* scratch notes: add -10 +10 to each end of the window for easy gauge
 * long notes: significantly larger ({-120, 120}, {-160, 160}, {-200, 200}, {-280, 220}})
 * long scratch notes: add -10 +10 to each end of long note window
 * For other judge windows: VERYEASY is 25% wider than EASY, NORMAL is 25% narrower, HARD is 50% narrower, and so on.
