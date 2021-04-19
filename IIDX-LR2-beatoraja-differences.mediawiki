@@ -413,6 +413,20 @@ These are for 7key and 14key modes; other modes in beatoraja have different valu
 | ±200
 | +1000
 |-
+| LR2 hard
+| ±15
+| ±30
+| ±60
+| ±200
+| +1000
+|-
+| LR2 very hard
+| ±8
+| ±24
+| ±40
+| ±200
+| +1000
+|-
 | beatoraja easy
 | ±20
 | ±60
@@ -458,3 +472,9 @@ https://github.com/exch-bms2/beatoraja/blob/master/src/bms/player/beatoraja/play
 https://github.com/exch-bms2/beatoraja/blob/master/src/bms/player/beatoraja/play/JudgeProperty.java
 
 https://ch.nicovideo.jp/mirai_s_bemani_blog/blomaga/ar1389382
+
+https://twitter.com/n13092s/status/908795911286878208
+
+http://stairway.sakura.ne.jp/bms/delay.htm#input
+
+
