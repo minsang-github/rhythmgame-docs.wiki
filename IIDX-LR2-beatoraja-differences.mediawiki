@@ -400,7 +400,7 @@ These are for 7key and 14key modes; other modes in beatoraja have different valu
 ! PR
 |-
 | LR2 easy
-| ±22
+| ±21
 | ±60
 | ±120
 | ±200
