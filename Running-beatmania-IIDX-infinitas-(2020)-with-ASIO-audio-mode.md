@@ -1,1 +1,1 @@
-Moved to https://minsang-github.github.io/iidxguide/misc_infasio.html
+Moved to https://iidx.org/misc_infasio.html
