@@ -1,1 +1,1 @@
-Moved to https://iidx.org/misc_dao.html
+Moved to https://iidx.org/misc/dao_controller_faq
