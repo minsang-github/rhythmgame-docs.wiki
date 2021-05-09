@@ -1,1 +1,1 @@
-Moved to https://iidx.org/misc_infasio.html
+Moved to https://iidx.org/misc/infinitas_asio
